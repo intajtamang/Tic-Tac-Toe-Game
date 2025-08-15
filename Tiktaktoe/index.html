@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-board">
+    <button class="box" id="btn1"></button>
+    <button class="box" id="btn2"></button>
+    <button class="box" id="btn3"></button>
+    <button class="box" id="btn4"></button>
+    <button class="box" id="btn5"></button>
+    <button class="box" id="btn6"></button>
+    <button class="box" id="btn7"></button>
+    <button class="box" id="btn8"></button>
+    <button class="box" id="btn9"></button>
+    </div>
+
+    <script>
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+        btn1=document.getElementById("btn1");
+
+        let chance="X";
+        
+        change_chance=function(){
+            if (chance=="X"){
+                chance="0";
+            }else{
+                chance="X";
+            }
+        };
+
+        btn1.onclick=function(){
+            btn1.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn2.onclick=function(){
+            btn2.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn3.onclick=function(){
+            btn3.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn4.onclick=function(){
+            btn4.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn5.onclick=function(){
+            btn5.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn6.onclick=function(){
+            btn6.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn7.onclick=function(){
+            btn7.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+        btn8.onclick=function(){
+            btn8.innerText=chance;
+            checkWin()
+            change_chance();
+        }
+
+        btn9.onclick=function(){
+                btn9.innerText=chance;
+                checkWin()
+                change_chance();
+            }
+
+        function checkWin(){
+            if (btn1.innerText==btn2.innerText &&
+            btn1.innerText==btn3.innerText &&
+            btn1.innerText!=""){
+                alert(chance + " Win");
+            }
+            else if(btn1.innerText==btn4.innerText &&
+            btn1.innerText==btn7.innerText &&
+            btn1.innerText!=""){
+                alert(chance + " Win");
+            }
+            else if(btn1.innerText==btn5.innerText &&
+            btn1.innerText==btn9.innerText &&
+            btn1.innerText!=""){
+                alert(chance + " Win");
+            }
+            else if(btn2.innerText==btn5.innerText && 
+            btn2.innerText==btn8.innerText && 
+            btn2.innerText!=""){
+                alert(chance + " Win");
+            }
+            else if(btn4.innerText==btn5.innerText &&
+            btn4.innerText==btn6.innerText &&
+            btn4.innerText!=""){
+                alert(chance + " Win")
+            }
+            else if(btn3.innerText==btn6.innerText &&
+            btn3.innerText==btn9.innerText &&
+            btn3.innerText!=""){
+                alert(chance + " win")
+            }
+            else if(btn7.innerText==btn8.innerText &&
+            btn7.innerText==btn9.innerText &&
+            btn7.innerText!=""){
+                alert(chance + " win")
+            }
+            else if(btn3.innerText==btn5.innerText &&
+            btn3.innerText==btn7.innerText &&
+            btn3.innerText!=""){
+                alert(chance + " Win")
+            }
+            
+        }
+
+
+
+    </script>
+</body>
+</html>
